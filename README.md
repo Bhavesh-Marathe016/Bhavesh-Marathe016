@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 📊 I’m currently working on:<br>Data Analytics and Business Analysis projects using Excel, SQL, Power BI, and Python to generate actionable business insights.<br><br>🤝 I’m looking to collaborate on:<br>Data Analytics, Business Intelligence, Business Analysis, Data Visualization, and Dashboard Development projects.<br><br>🆘 I’m looking for help with:<br>Advanced SQL, Python for Data Analytics, Machine Learning fundamentals, Requirement Gathering, and real-world Business Analyst methodologies.<br><br>🌱 I’m currently learning:<br>Python, SQL, Power BI, Data Analytics, Business Analysis, Data Modeling, Statistics, and Agile methodologies.<br><br>💬 Ask me about:<br>Excel, SQL, Power BI, Python, Data Cleaning, Data Visualization, Dashboard Creation, Business Analysis, KPI Tracking, and Reporting.<br><br>⚡ Fun fact:<br>I enjoy turning raw data into meaningful insights and combining analytical thinking with business understanding to solve real-world problems.
 
 
